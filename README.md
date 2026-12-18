@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Yathindra 👋
 
-<!--
-**Yathindra-mestha/Yathindra-mestha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical software, from small web apps to Windows tools. I enjoy turning everyday problems into clear, useful projects.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [ClearSpace](https://github.com/Yathindra-mestha/ClearSpace) — Windows cleanup app with file review, duplicate detection, and scheduled cleanup. [Download the latest build](https://github.com/Yathindra-mestha/ClearSpace/releases/latest).
+- [PYQ Analyzer](https://github.com/Yathindra-mestha/PYQ-analyzer) — Upload past-paper PDFs, extract questions, review repeated topics, and export results.
+- [Finance Tracker](https://github.com/Yathindra-mestha/aws-serverless-finance-tracker) — Personal finance dashboard designed around AWS serverless services.
+- [Campus Connect](https://github.com/Yathindra-mestha/Campus-connect) — A campus-focused web app built with TypeScript.
+- [Cyber Security Quiz](https://github.com/Yathindra-mestha/NPTL-Cyber-security-quiz) — Practice questions and full tests for NPTEL cyber security topics.
+
+## Tools I use
+
+`C#` · `.NET` · `TypeScript` · `JavaScript` · `React` · `Python` · `FastAPI` · `AWS` · `Node.js` · `MongoDB` · `Docker`
+
+## More
+
+- [LeetCode solutions](https://github.com/Yathindra-mestha/leetcode-solutions)
+- [Node.js registration demo](https://github.com/Yathindra-mestha/Docker)
+
+I keep improving these projects as I learn and build.
