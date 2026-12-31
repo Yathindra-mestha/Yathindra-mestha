@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg" />
-    <img src="./assets/singularity-hero-light.svg" alt="Yathindra’s Singularity banner, an animated black hole drawn from GitHub activity" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-motion-dark.svg" />
+    <img src="./assets/singularity-motion-light.svg" alt="Yathindra’s Singularity banner, an animated black hole drawn from GitHub activity" width="100%" />
   </picture>
 </p>
 
