@@ -1,11 +1,11 @@
+![Yathindra’s terminal profile with a sunglasses cat in ASCII art, featured projects, tech stack, and a GitHub activity snapshot](./assets/profile-neofetch.svg)
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-motion-dark.svg" />
     <img src="./assets/singularity-motion-light.svg" alt="Yathindra’s Singularity banner, an animated black hole drawn from GitHub activity" width="100%" />
   </picture>
 </p>
-
-![Yathindra’s terminal profile with a sunglasses cat in ASCII art, featured projects, tech stack, and a GitHub activity snapshot](./assets/profile-neofetch.svg)
 
 ## Hi, I'm Yathindra
 
