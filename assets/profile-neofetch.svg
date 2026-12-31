@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="450" viewBox="0 0 900 450" role="img" aria-labelledby="title details">
+  <title id="title">Yathindra’s developer terminal</title>
+  <desc id="details">A cat wearing sunglasses in ASCII art. Yathindra builds desktop, web, and cloud apps with C#, .NET, TypeScript, JavaScript and AWS. Featured work includes ClearSpace, Campus Connect and Finance Tracker. GitHub snapshot through December 31, 2026: 148 contributions, 19 active days, and a longest streak of 5 days.</desc>
+  <defs>
+    <linearGradient id="edge">
+      <stop stop-color="#615089"/>
+      <stop offset=".55" stop-color="#2c3a59"/>
+      <stop offset="1" stop-color="#355d73"/>
+    </linearGradient>
+    <radialGradient id="violet">
+      <stop stop-color="#624798" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#624798" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blue">
+      <stop stop-color="#347997" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#347997" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="portrait" x2="0" y2="1">
+      <stop stop-color="#d8b6fa"/>
+      <stop offset=".58" stop-color="#b9a8fc"/>
+      <stop offset="1" stop-color="#70d5ee"/>
+    </linearGradient>
+    <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse">
+      <path d="M23 0H0v23" fill="none" stroke="#8f9cc6" stroke-opacity=".105"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="898" height="448" rx="17"/></clipPath>
+  </defs>
+  <style>
+    text{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace}
+    .muted{fill:#a7b0cc}
+    .main{fill:#edf1ff}
+    .accent{fill:#98dfee}
+    .heading{font-size:23px;font-weight:700}
+    .value{font-size:17px}
+    .small{font-size:14px}
+    .section{font-size:14px;fill:#c7b4f5;font-weight:700}
+    .art{font-size:17px;fill:url(#portrait)}
+    .cursor{animation:blink 1.1s steps(1) 6}
+    .boot{animation:appear .48s ease-out both}
+    @keyframes blink{50%{opacity:.2}}
+    @keyframes appear{from{opacity:0;transform:translateY(4px)}}
+    @media(prefers-reduced-motion:reduce){.cursor,.boot{animation:none}}
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="900" height="450" fill="#0e1320"/>
+    <ellipse cx="180" cy="207" rx="288" ry="233" fill="url(#violet)"/>
+    <ellipse cx="768" cy="308" rx="316" ry="242" fill="url(#blue)"/>
+    <rect width="900" height="51" fill="#182033"/>
+    <path d="M0 51H900" stroke="#30415d"/>
+    <circle cx="24" cy="25" r="4.5" fill="#ed8fa3"/>
+    <circle cx="40" cy="25" r="4.5" fill="#dfbd83"/>
+    <circle cx="56" cy="25" r="4.5" fill="#81c9ae"/>
+    <text x="450" y="31" class="small muted" text-anchor="middle">yathindra@github: ~</text>
+    <text x="874" y="31" class="small muted" text-anchor="end">profile</text>
+
+    <g class="boot">
+      <rect x="24" y="73" width="335" height="351" rx="9" fill="#141b2b" fill-opacity=".65" stroke="#374269"/>
+      <rect x="25" y="74" width="333" height="349" rx="8" fill="url(#grid)"/>
+      <path d="M42 101V91h10m279 0h10v10M42 397v10h10m279 0h10v-10" stroke="#9d87e1" fill="none" opacity=".76"/>
+      <text x="43" y="121" class="small accent">avatar.ascii</text>
+      <g class="art" xml:space="preserve">
+        <text x="49" y="156">   /\                  /\</text>
+        <text x="49" y="174">  /::\__    /\/\    __/::\</text>
+        <text x="49" y="192"> |:..:::''''::::'''':::..:|</text>
+        <text x="49" y="210"> |::..::::........::::..::|</text>
+        <text x="49" y="228"> /::.'---.        .---'.::\</text>
+        <text x="49" y="246">|:==|#####|======|#####|==:|</text>
+        <text x="49" y="264">|:..'#####'......'#####'..:|</text>
+        <text x="49" y="282">\:... '---'  /\  '---' ...:/</text>
+        <text x="49" y="300"> \::  -=     \/     =-  ::/</text>
+        <text x="49" y="318">  '::..   \__||__/   ..::'</text>
+        <text x="49" y="336">    ':::..        ..:::'</text>
+        <text x="49" y="354">       '::--------::'</text>
+      </g>
+      <path d="M43 375H340" stroke="#8394bd" opacity=".28"/>
+      <text x="43" y="397" class="small muted">@Yathindra-mestha</text>
+
+      <text x="390" y="101" class="heading"><tspan class="accent">$</tspan><tspan class="main"> neofetch</tspan></text>
+      <text x="390" y="134" class="value main">Yathindra<tspan class="muted">@github</tspan></text>
+      <path d="M390 149H874" stroke="#3a4c68"/>
+      <text x="390" y="174" class="section">WORK</text>
+      <text x="510" y="174" class="value main">Desktop, web &amp; cloud apps</text>
+      <text x="390" y="202" class="section">STACK</text>
+      <text x="510" y="202" class="value main">C# · .NET · TS · JS · AWS</text>
+
+      <text x="390" y="244" class="section">PROJECTS</text>
+      <text x="510" y="244" class="value main">ClearSpace</text>
+      <text x="510" y="271" class="value main">Campus Connect</text>
+      <text x="510" y="298" class="value main">AWS Finance Tracker</text>
+
+      <path d="M390 318H874" stroke="#3a4c68"/>
+      <text x="390" y="344" class="section">ACTIVITY</text>
+      <text x="510" y="344" class="value main">148 contributions · 19 active days</text>
+      <text x="510" y="369" class="small muted">Longest streak: 5 days · 2026-12-31</text>
+      <text x="390" y="409" class="value accent">$</text>
+      <rect x="414" y="396" width="10" height="16" rx="1" fill="#98dfee" class="cursor"/>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="899" height="449" rx="17.5" fill="none" stroke="url(#edge)"/>
+</svg>

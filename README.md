@@ -5,6 +5,8 @@
   </picture>
 </p>
 
+![Yathindra’s terminal profile with a sunglasses cat in ASCII art, featured projects, tech stack, and a GitHub activity snapshot](./assets/profile-neofetch.svg)
+
 ## Hi, I'm Yathindra
 
 I build practical apps and tools. I enjoy learning new tech and making everyday tasks easier.
@@ -26,10 +28,6 @@ I build practical apps and tools. I enjoy learning new tech and making everyday 
 | [Finance Tracker](https://github.com/Yathindra-mestha/aws-serverless-finance-tracker) | Personal finance app built with AWS services. |
 | [Campus Connect](https://github.com/Yathindra-mestha/Campus-connect) | Web app for students to share projects and connect. |
 | [Cyber Security Quiz](https://github.com/Yathindra-mestha/NPTL-Cyber-security-quiz) | Practice questions and tests for NPTEL cyber security topics. |
-
-## GitHub activity
-
-![GitHub activity terminal showing total contributions, active days, current streak, longest streak, and monthly activity over the last 365 days](./assets/github-activity-terminal.svg)
 
 ## Other projects
 
