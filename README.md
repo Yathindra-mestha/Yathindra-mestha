@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="./assets/terminal-banner.svg" alt="Custom animated terminal banner introducing Yathindra's software projects" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg" />
+    <img src="./assets/singularity-hero-light.svg" alt="Yathindra’s Singularity banner, an animated black hole drawn from GitHub activity" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
