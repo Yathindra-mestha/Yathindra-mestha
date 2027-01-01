@@ -1,5 +1,3 @@
-![Yathindra’s terminal profile with a sunglasses cat in ASCII art, featured projects, tech stack, and a GitHub activity snapshot](./assets/profile-neofetch.svg)
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-motion-dark.svg" />
